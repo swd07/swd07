@@ -8,9 +8,14 @@
 
 <br/>
 
+[![Website](https://img.shields.io/badge/WEBSITE-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://swd07.github.io/)
 [![Portfolio](https://img.shields.io/badge/AI_PORTFOLIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/swd07/ai-platform-portfolio)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Edharaev)
 [![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haraev87@gmail.com)
+
+<br/>
+
+**Latest article:** [Evidence, Not Answers: Why Our VLM Never Made the Final Decision](https://swd07.github.io/articles/evidence-not-answers/)
 
 <br/>
 
