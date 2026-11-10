@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Production+Retrieval+%E2%80%A2+Computer+Vision+%E2%80%A2+LLM+Agents+%E2%80%A2+GPU+Inference;Building+AI+systems+that+survive+real+users+and+real+data;From+prototype+to+production+with+measurable+evaluation" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=AI+Agents+under+safety+policies+%E2%80%A2+Business+Platforms+%E2%80%A2+MCP+%E2%80%A2+Computer+Vision;Building+AI+systems+that+survive+real+users+and+real+data;From+prototype+to+production+with+measurable+evaluation" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -25,15 +25,72 @@
 
 <br/>
 
-<sub><b>Open to Senior Applied AI · Forward-Deployed Engineering · AI Solutions Architecture roles</b></sub>
+<sub><b>Building AI platforms for businesses as an independent engineer · open to Forward-Deployed and AI Solutions Architecture roles</b></sub>
 
 <br/><br/>
 
-**[Production](#-production-ai-end-to-end) · [Live system](#-what-production-looks-like) · [Engineering](#-featured-engineering) · [Stack](#-ai--ml-stack) · [Principles](#-engineering-dna)**
+**[Recent builds](#-recent-builds-2026) · [Production](#-production-ai-end-to-end) · [Live system](#-what-production-looks-like) · [Engineering](#-featured-engineering) · [Stack](#-ai--ml-stack) · [Principles](#-engineering-dna)**
 
 </div>
 
 ---
+
+## 🔥 Recent builds, 2026
+
+Three projects from the last two months, each shipped end to end: agents under a safety policy, a product from hackathon to a real company, and a marketing platform run for a real client.
+
+<table>
+<tr>
+<td width="34%" valign="top">
+
+[![ProbeForge — AI Field Electrician](https://img.shields.io/badge/PROBEFORGE-AI_FIELD_ELECTRICIAN-E6522C?style=for-the-badge)](https://github.com/swd07/probeforge)
+
+An agent that reads the wiring drawing of a **real transfer switch**, chooses its own measurements and finds the root cause, under a **safety policy enforced in code**. Meta Global AI Developer Hackathon, solo, MIT.
+
+`Muse Spark` `Tool Calling` `Safety Policy` `Sealed Holdout` `Docker + Caddy`
+
+**Evidence (28 unseen faults):**
+- hybrid: 0 confidently wrong, never lost the load
+- 2.6 readings and $0.006 per case
+- frozen components, one run, no reruns
+
+[Case study](https://swd07.github.io/projects/probeforge/) · [Demo video](https://www.youtube.com/watch?v=8GZ8l6iK3yw)
+
+</td>
+<td width="33%" valign="top">
+
+[![GrowthOS — AI Marketing Platform](https://img.shields.io/badge/GROWTHOS-AI_MARKETING_PLATFORM-8957E5?style=for-the-badge)](https://swd07.github.io/projects/growthos/)
+
+**MCP server** that lets Claude Code prepare, review and publish content for real clients, with an approval console where a human decides: **the model never holds the code that publishes**.
+
+`MCP` `Human Approval` `Instagram / Meta API` `Client Isolation` `Audits`
+
+**State, stated honestly:**
+- publishing verified live (Telegram, Instagram)
+- first client onboarded Nov 2026, a Chinese restaurant in Tbilisi
+- measurement loop in progress
+
+[Case study](https://swd07.github.io/projects/growthos/) · code is private
+
+</td>
+<td width="33%" valign="top">
+
+[![PermitGuard — Work-Permit Compliance](https://img.shields.io/badge/PERMITGUARD-WORK--PERMIT_COMPLIANCE-238636?style=for-the-badge)](https://swd07.github.io/projects/permitguard/)
+
+Native Android app for the worker and a live HR platform that keep **foreign workers in Georgia legal**: deadlines and fines in tested code, document scanning, a grounded assistant in three languages.
+
+`Expo / React Native` `Supabase` `MCP` `Deterministic Rules`
+
+**From hackathon to deployment:**
+- built in one weekend (Hacktoberfest Georgia 2026)
+- 1,200-employee demo dataset, HR dashboard in GEL
+- now being deployed at a company, on its own server
+
+[Case study](https://swd07.github.io/projects/permitguard/) · [Demo video](https://swd07.github.io/projects/permitguard/)
+
+</td>
+</tr>
+</table>
 
 ## ⚡ Production AI, end to end
 
@@ -51,7 +108,7 @@ My bias is toward **measurable impact, honest evaluation and systems that stay r
 <td width="25%" align="center">
 <h2>9–11k</h2>
 <b>Orders / month</b><br/>
-<sub>98% via platform</sub>
+<sub>100% via platform</sub>
 </td>
 <td width="25%" align="center">
 <h2>0.91</h2>
@@ -123,7 +180,7 @@ Production **field-sales and commercial-operations platform** integrating offlin
 
 **Production evidence:**
 - ~3,800 retail outlets · ~1,500 active monthly
-- 9–11k company orders/month · 98% with platform-generated ID
+- 9–11k company orders/month · 100% through the platform
 - 45.8k / 46.5k platform orders created offline
 - 103 GB PostgreSQL · ~278M rows
 
@@ -242,10 +299,14 @@ Internal **release orchestration control plane** connecting Git state to multi-e
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Langfuse](https://img.shields.io/badge/Langfuse-111111?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square)
+![Meta Llama API](https://img.shields.io/badge/Meta_Llama_%2F_Muse_Spark-0467DF?style=flat-square&logo=meta&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-`Computer Vision` · `OCR` · `Vision-Language Models` · `Dense Retrieval` · `Retrieval-Augmented Systems` · `Vector Search` · `LLM Agents` · `Multi-Agent Orchestration` · `Tool Calling` · `MCP` · `GPU Inference` · `Evaluation` · `Observability` · `Business Action Agents` · `Release Engineering` · `Marketing Intelligence`
+`LLM Agents under Safety Policies` · `MCP Servers` · `Human-in-the-loop Approval` · `Computer Vision` · `OCR` · `Vision-Language Models` · `Dense Retrieval` · `Retrieval-Augmented Systems` · `Vector Search` · `LLM Agents` · `Multi-Agent Orchestration` · `Tool Calling` · `MCP` · `GPU Inference` · `Evaluation` · `Observability` · `Business Action Agents` · `Release Engineering` · `Marketing Intelligence`
 
 </div>
 
@@ -266,7 +327,7 @@ Internal **release orchestration control plane** connecting Git state to multi-e
 
 ### Building AI systems that actually reach production.
 
-**Applied AI · Production Retrieval · Computer Vision · LLM Systems · Multi-Agent Orchestration · AI Infrastructure · Business Action Agents · Release Engineering · Growth Systems · Product Engineering**
+**Applied AI · AI Agents under Safety Policies · MCP · Business Platforms · Computer Vision · Growth Systems · AI Infrastructure · Product Engineering**
 
 <br/>
 
