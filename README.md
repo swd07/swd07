@@ -8,7 +8,8 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/WEBSITE-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://swd07.github.io/)
+[![Website](https://img.shields.io/badge/SWD07.COM-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://swd07.com/)
+[![Projects](https://img.shields.io/badge/PROJECTS-8957E5?style=for-the-badge&logo=githubpages&logoColor=white)](https://swd07.github.io/)
 [![Portfolio](https://img.shields.io/badge/AI_PORTFOLIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/swd07/ai-platform-portfolio)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Edharaev)
 [![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haraev87@gmail.com)
